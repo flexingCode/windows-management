@@ -3,7 +3,12 @@ import react from '@vitejs/plugin-react'
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vite'
 
-export default defineConfig({
+// Project site: https://flexingcode.github.io/windows-management/
+const pagesBase = '/windows-management/'
+
+export default defineConfig(({ command, mode }) => ({
+  // Dev stays at /. Production and preview match the GitHub Pages subpath.
+  base: command === 'serve' && mode === 'development' ? '/' : pagesBase,
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
@@ -20,4 +25,4 @@ export default defineConfig({
     port: 4731,
     strictPort: true,
   },
-})
+}))
