@@ -33,3 +33,4 @@ El servidor de desarrollo queda en el puerto 4731. Ábrelo en Chrome y concede e
 | 3 | Preguntar (predeterminado) |
 
 La página no puede leer el valor configurado por el administrador. Se deduce por si Chrome pregunta, concede en silencio o rechaza en silencio.
+# window-permission-chromiun
